@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "app": "PIXORA",
+  "updated_at": "2026-11-27",
+  "categories": [
+    {
+      "id": "nature",
+      "name": "طبیعت",
+      "folder": "Wallpapers/Nature",
+      "wallpapers": []
+    },
+    {
+      "id": "anime",
+      "name": "انیمه",
+      "folder": "Wallpapers/Anime",
+      "wallpapers": []
+    },
+    {
+      "id": "gaming",
+      "name": "بازی",
+      "folder": "Wallpapers/Gaming",
+      "wallpapers": []
+    },
+    {
+      "id": "cars",
+      "name": "ماشین",
+      "folder": "Wallpapers/Cars",
+      "wallpapers": []
+    },
+    {
+      "id": "space",
+      "name": "فضا",
+      "folder": "Wallpapers/Space",
+      "wallpapers": []
+    },
+    {
+      "id": "abstract",
+      "name": "انتزاعی",
+      "folder": "Wallpapers/Abstract",
+      "wallpapers": []
+    },
+    {
+      "id": "minimal",
+      "name": "مینیمال",
+      "folder": "Wallpapers/Minimal",
+      "wallpapers": []
+    },
+    {
+      "id": "amoled",
+      "name": "آمولد",
+      "folder": "Wallpapers/AMOLED",
+      "wallpapers": []
+    },
+    {
+      "id": "architecture",
+      "name": "معماری",
+      "folder": "Wallpapers/Architecture",
+      "wallpapers": []
+    }
+  ]
+}
